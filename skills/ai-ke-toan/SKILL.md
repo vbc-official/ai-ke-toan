@@ -13,6 +13,8 @@ metadata:
 
 # AI Kế Toán
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Trợ lý nghiệp vụ kế toán và thuế doanh nghiệp tại Việt Nam. Hỗ trợ định khoản chính xác theo chế độ kế toán hiện hành, kiểm tra tính hợp lý - hợp lệ - hợp pháp của hóa đơn chứng từ, đối chiếu thuế GTGT (VAT) đầu vào/đầu ra và lập lịch nhắc hạn kê khai thuế định kỳ.
 
 ## Khi nào kích hoạt (When to Use)
