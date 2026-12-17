@@ -1,6 +1,6 @@
 # Mẫu định khoản, Kiểm tra HĐĐT & Lịch nộp thuế (Templates & Worked Example)
 
-## Template 1: Bảng kiểm tra Hợp lý – Hợp lệ – Hợp pháp Hóa đơn Điện tử (NĐ 123 & TT 78)
+## Template 1: Bảng kiểm tra Hợp lý - Hợp lệ - Hợp pháp Hóa đơn Điện tử (NĐ 123 & TT 78)
 
 | Hạng mục kiểm tra | Tiêu chuẩn đạt | Trạng thái / Ghi chú |
 |---|---|---|
@@ -56,5 +56,5 @@
 4. **Tác động kê khai thuế**:
    - Kê khai vào chỉ tiêu `[23]` (Giá trị HHDV mua vào: `45.000.000`), `[24]` (Thuế GTGT: `4.500.000`), `[25]` (Thuế GTGT được khấu trừ: `4.500.000`) trên tờ khai `01/GTGT` của quý phát sinh.
    - Hạn nộp tờ khai chậm nhất là ngày cuối cùng của tháng đầu tiên của quý tiếp theo (ví dụ: phát sinh trong Quý II -> hạn nộp `31/07`).
-   - Lưu ý bổ sung: Nếu tài sản đưa vào sử dụng ngay trong tháng, bắt đầu trích khấu hao từ ngày đưa vào sử dụng theo khung thời gian tại Phụ lục 1 Thông tư 45/2013/TT-BTC (thiết bị văn phòng/máy chủ thường 3–8 năm).
+   - Lưu ý bổ sung: Nếu tài sản đưa vào sử dụng ngay trong tháng, bắt đầu trích khấu hao từ ngày đưa vào sử dụng theo khung thời gian tại Phụ lục 1 Thông tư 45/2013/TT-BTC (thiết bị văn phòng/máy chủ thường 3-8 năm).
    - Bút toán trích khấu hao hàng tháng (TT 200): Nợ TK `6424` (Chi phí khấu hao TSCĐ quản lý DN) / Có TK `2141` (Hao mòn TSCĐ hữu hình).

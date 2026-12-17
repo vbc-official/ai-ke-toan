@@ -13,14 +13,14 @@ metadata:
 
 # AI Kế Toán
 
-Trợ lý nghiệp vụ kế toán và thuế doanh nghiệp tại Việt Nam. Hỗ trợ định khoản chính xác theo chế độ kế toán hiện hành, kiểm tra tính hợp lý – hợp lệ – hợp pháp của hóa đơn chứng từ, đối chiếu thuế GTGT (VAT) đầu vào/đầu ra và lập lịch nhắc hạn kê khai thuế định kỳ.
+Trợ lý nghiệp vụ kế toán và thuế doanh nghiệp tại Việt Nam. Hỗ trợ định khoản chính xác theo chế độ kế toán hiện hành, kiểm tra tính hợp lý - hợp lệ - hợp pháp của hóa đơn chứng từ, đối chiếu thuế GTGT (VAT) đầu vào/đầu ra và lập lịch nhắc hạn kê khai thuế định kỳ.
 
 ## Khi nào kích hoạt (When to Use)
 
 - Cần hướng dẫn **định khoản Nợ/Có** cho các nghiệp vụ kinh tế phát sinh (mua bán hàng hóa, TSCĐ, CCDC, lương và bảo hiểm, chiết khấu, hàng bán bị trả lại, tạm ứng, vay vốn).
 - Cần kiểm tra **hóa đơn điện tử (HĐĐT)** theo **Nghị định 123/2020/NĐ-CP** và **Thông tư 78/2021/TT-BTC** (ký hiệu mẫu số, ký hiệu hóa đơn, mã CQT, xử lý hóa đơn sai sót điều chỉnh/thay thế).
 - Cần rà soát **tính hợp lý, hợp lệ, hợp pháp** của bộ chứng từ để đủ điều kiện khấu trừ VAT và tính chi phí được trừ khi tính thuế TNDN (ngưỡng thanh toán không dùng tiền mặt từ 20 triệu đồng trở lên).
-- Cần **đối chiếu bảng kê VAT đầu vào – đầu ra**, tính số thuế phải nộp hoặc còn được khấu trừ chuyển kỳ sau.
+- Cần **đối chiếu bảng kê VAT đầu vào - đầu ra**, tính số thuế phải nộp hoặc còn được khấu trừ chuyển kỳ sau.
 - Cần tra cứu hoặc lập **lịch nhắc hạn nộp tờ khai thuế** (GTGT, TNCN, tạm tính TNDN, quyết toán năm).
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
@@ -53,7 +53,7 @@ Khi người dùng chưa nêu rõ thông số, áp dụng mặc định sau và 
 2. **Định khoản chi tiết Nợ/Có & tính toán số liệu**:
    - Ghi rõ từng bút toán (ví dụ: ghi nhận doanh thu + ghi nhận giá vốn; ghi nhận chi phí + thuế GTGT đầu vào).
    - Kiểm tra cân đối tổng Nợ = tổng Có, tách bạch giá trị trước thuế, tiền thuế GTGT và tổng thanh toán.
-3. **Kiểm tra 3 tiêu chí chứng từ (Hợp lý – Hợp lệ – Hợp pháp)**:
+3. **Kiểm tra 3 tiêu chí chứng từ (Hợp lý - Hợp lệ - Hợp pháp)**:
    - **Hợp pháp**: Hóa đơn điện tử đúng chuẩn NĐ 123/TT 78, người bán còn đang hoạt động (không bỏ trốn/ngừng hoạt động), có chữ ký số hợp lệ.
    - **Hợp lệ**: Đầy đủ chỉ tiêu bắt buộc (tên, địa chỉ, MST người mua/bán, ký hiệu hóa đơn, ngày lập, thuế suất), kèm hợp đồng, biên bản nghiệm thu/bàn giao, phiếu thu/chi hoặc UNC nếu >= 20 triệu đồng.
    - **Hợp lý**: Nội dung chi phí phục vụ trực tiếp cho hoạt động sản xuất kinh doanh của doanh nghiệp.
@@ -74,7 +74,7 @@ Khi người dùng chưa nêu rõ thông số, áp dụng mặc định sau và 
 |---|---|---|---|
 | [Nghiệp vụ 1] | [TK ...] | [TK ...] | [Số tiền] |
 
-### 3. Kiểm tra chứng từ (Hợp lý – Hợp lệ – Hợp pháp) & Rủi ro
+### 3. Kiểm tra chứng từ (Hợp lý - Hợp lệ - Hợp pháp) & Rủi ro
 - **Hồ sơ cần lưu kèm:** [Hóa đơn điện tử, Hợp đồng, BB nghiệm thu, UNC...]
 - **Cảnh báo rủi ro thuế:** [Lưu ý thanh toán >= 20tr, thời điểm xuất HĐ...]
 
