@@ -1,0 +1,18 @@
+{
+  "name": "ai-ke-toan",
+  "displayName": "AI Kế Toán (AI-25) — Hỗ trợ xử lý hóa đơn và sổ sách",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-ke-toan",
+  "homepage": "https://github.com/vbc-official/ai-ke-toan",
+  "description": "Hỗ trợ xử lý hóa đơn và sổ sách. Dành cho Kế toán viên.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Cần hướng dẫn định khoản Nợ/Có cho các nghiệp vụ kinh tế phát sinh (mua bán hàng hóa, TSCĐ, CCDC, lương và bảo hiểm, chiết khấu, hàng bán bị trả lại, tạm ứng, vay vốn)",
+    "Cần kiểm tra hóa đơn điện tử (HĐĐT) theo Nghị định 123/2020/NĐ-CP và Thông tư 78/2021/TT-BTC (ký hiệu mẫu số, ký hiệu hóa đơn, mã CQT, xử lý hóa đơn sai sót điều chỉnh/thay thế)",
+    "Cần rà soát tính hợp lý, hợp lệ, hợp pháp của bộ chứng từ để đủ điều kiện khấu trừ VAT và tính chi phí được trừ khi tính thuế TNDN (ngưỡng thanh toán không dùng tiền mặt từ 20 triệu đồng trở lên)"
+  ]
+}
