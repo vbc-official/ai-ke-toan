@@ -1,14 +1,7 @@
 ---
 name: ai-ke-toan
-description: Hỗ trợ kế toán viên Việt Nam định khoản Nợ/Có theo Thông tư 200/2014/TT-BTC và Thông tư 133/2016/TT-BTC, rà soát hóa đơn điện tử theo Nghị định 123/2020/NĐ-CP & Thông tư 78/2021/TT-BTC, đối chiếu VAT và nhắc hạn nộp tờ khai thuế.
-metadata:
-  code: AI-25
-  title: "AI Kế Toán"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Kế toán viên"
-  menu_categories: ["Business", "Documents", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Kế Toán: Hỗ trợ kế toán viên Việt Nam định khoản Nợ/Có theo Thông tư 200/2014/TT-BTC và Thông tư 133/2016/TT-BTC, rà soát hóa đơn điện tử theo Nghị định 123/2020/NĐ-CP & Thông tư 78/2021/TT-BTC, đối chiếu VAT và nhắc hạn nộp tờ khai thuế.
 ---
 
 # AI Kế Toán

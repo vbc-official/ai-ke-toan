@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-ke-toan",
-  "homepage": "https://github.com/vbc-official/ai-ke-toan",
+  "homepage": "https://github.com/vbc-official",
   "description": "Support Vietnamese accounting entries, e-invoices, and tax. Hỗ trợ xử lý hóa đơn và sổ sách. Target: Accountants / Kế toán viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
