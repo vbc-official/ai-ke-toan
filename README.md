@@ -1,13 +1,13 @@
 # AI Kế Toán
 
-> **EN:** Support Vietnamese accounting entries, e-invoices, and tax | **VI:** Hỗ trợ xử lý hóa đơn và sổ sách
-> **Target Users / Đối tượng:** Accountants / Kế toán viên | **Group:** Việt Nam | **Categories:** `Business, Documents, Made for Vietnam`
+> **Mô tả:** Hỗ trợ xử lý hóa đơn và sổ sách
+> **Đối tượng:** Kế toán viên | **Nhóm:** Việt Nam | **Danh mục:** `Business, Documents, Made for Vietnam`
 
-Support Vietnamese accounting entries, e-invoices, and tax. Hỗ trợ xử lý hóa đơn và sổ sách.
+Hỗ trợ xử lý hóa đơn và sổ sách.
 
 ---
 
-## When to Use / Khi nào sử dụng
+## Khi nào sử dụng
 
 - Cần hướng dẫn **định khoản Nợ/Có** cho các nghiệp vụ kinh tế phát sinh (mua bán hàng hóa, TSCĐ, CCDC, lương và bảo hiểm, chiết khấu, hàng bán bị trả lại, tạm ứng, vay vốn).
 - Cần kiểm tra **hóa đơn điện tử (HĐĐT)** theo **Nghị định 123/2020/NĐ-CP** và **Thông tư 78/2021/TT-BTC** (ký hiệu mẫu số, ký hiệu hóa đơn, mã CQT, xử lý hóa đơn sai sót điều chỉnh/thay thế).
@@ -15,7 +15,7 @@ Support Vietnamese accounting entries, e-invoices, and tax. Hỗ trợ xử lý 
 - Cần **đối chiếu bảng kê VAT đầu vào - đầu ra**, tính số thuế phải nộp hoặc còn được khấu trừ chuyển kỳ sau.
 - Cần tra cứu hoặc lập **lịch nhắc hạn nộp tờ khai thuế** (GTGT, TNCN, tạm tính TNDN, quyết toán năm).
 
-## Workflow / Quy trình thực hiện
+## Quy trình thực hiện
 
 1. **Xác định chế độ kế toán & bản chất nghiệp vụ**:
 2. **Định khoản chi tiết Nợ/Có & tính toán số liệu**:
@@ -23,42 +23,42 @@ Support Vietnamese accounting entries, e-invoices, and tax. Hỗ trợ xử lý 
 4. **Đối chiếu VAT & Cảnh báo rủi ro thuế**:
 5. **Nhắc hạn nộp tờ khai & nghĩa vụ thuế**:
 
-## Inside This Skill / Tài liệu bên trong
+## Tài liệu bên trong
 
-- [skills/ai-ke-toan/SKILL.md](./skills/ai-ke-toan/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
-- [skills/ai-ke-toan/references/templates.md](./skills/ai-ke-toan/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+- [skills/ai-ke-toan/SKILL.md](./skills/ai-ke-toan/SKILL.md) - Tài liệu hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và tiêu chuẩn kiểm tra.
+- [skills/ai-ke-toan/references/templates.md](./skills/ai-ke-toan/references/templates.md) - Biểu mẫu và ví dụ thực tế sẵn sàng áp dụng.
 
 ---
 
-## Installation / Cài đặt
+## Hướng dẫn cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-ke-toan.git
 ```
 
-### Antigravity (Plugin)
-Copy `ai-ke-toan/` into your plugins directory / Chép thư mục `ai-ke-toan/` vào:
+### Antigravity (Dạng Plugin)
+Chép thư mục `ai-ke-toan/` vào thư mục plugins:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-ke-toan\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-ke-toan/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
-Copy `skills/ai-ke-toan/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Dạng Skill độc lập)
+Chép thư mục `skills/ai-ke-toan/` vào `~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án của bạn.
 
 ---
 
-## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+## Chức năng Cốt lõi
 
-1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-ke-toan/SKILL.md` and bilingual templates in `skills/ai-ke-toan/references/templates.md`.
-2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+1. **Thực thi AI có cấu trúc:** Nạp toàn bộ quy trình vận hành trong `skills/ai-ke-toan/SKILL.md` và biểu mẫu chuẩn tại `skills/ai-ke-toan/references/templates.md`.
+2. **Kiểm tra dữ liệu đầu vào:** Xác thực các trường ngữ cảnh bắt buộc (`goal`, `context`, `audience`, `outputFormat`) trước khi thực thi.
 
-### Sample Prompts / Câu lệnh mẫu
+### Câu lệnh mẫu
 - *"Cần hướng dẫn định khoản Nợ/Có cho các nghiệp vụ kinh tế phát sinh (mua bán hàng hóa, TSCĐ, CCDC, lương và bảo hiểm, chiết khấu, hàng bán bị trả lại, tạm ứng, vay vốn)"*
 - *"Cần kiểm tra hóa đơn điện tử (HĐĐT) theo Nghị định 123/2020/NĐ-CP và Thông tư 78/2021/TT-BTC (ký hiệu mẫu số, ký hiệu hóa đơn, mã CQT, xử lý hóa đơn sai sót điều chỉnh/thay thế)"*
 - *"Cần rà soát tính hợp lý, hợp lệ, hợp pháp của bộ chứng từ để đủ điều kiện khấu trừ VAT và tính chi phí được trừ khi tính thuế TNDN (ngưỡng thanh toán không dùng tiền mặt từ 20 triệu đồng trở lên)"*
 
 ---
 
-## License / Giấy phép
+## Giấy phép
 
-Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Bản quyền (c) 2026 Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC).
+Xuất bản bởi [Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://github.com/vbc-official).

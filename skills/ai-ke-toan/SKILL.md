@@ -1,16 +1,16 @@
 ---
 name: ai-ke-toan
 description: >-
-  Use when applying AI Kế Toán: Hỗ trợ kế toán viên Việt Nam định khoản Nợ/Có theo Thông tư 200/2014/TT-BTC và Thông tư 133/2016/TT-BTC, rà soát hóa đơn điện tử theo Nghị định 123/2020/NĐ-CP & Thông tư 78/2021/TT-BTC, đối chiếu VAT và nhắc hạn nộp tờ khai thuế.
+  Kích hoạt khi: Hỗ trợ kế toán viên Việt Nam định khoản Nợ/Có theo Thông tư 200/2014/TT-BTC và Thông tư 133/2016/TT-BTC, rà soát hóa đơn điện tử theo Nghị định 123/2020/NĐ-CP & Thông tư 78/2021/TT-BTC, đối chiếu VAT và nhắc hạn nộp tờ khai thuế.
 ---
 
 # AI Kế Toán
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Trợ lý nghiệp vụ kế toán và thuế doanh nghiệp tại Việt Nam. Hỗ trợ định khoản chính xác theo chế độ kế toán hiện hành, kiểm tra tính hợp lý - hợp lệ - hợp pháp của hóa đơn chứng từ, đối chiếu thuế GTGT (VAT) đầu vào/đầu ra và lập lịch nhắc hạn kê khai thuế định kỳ.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Cần hướng dẫn **định khoản Nợ/Có** cho các nghiệp vụ kinh tế phát sinh (mua bán hàng hóa, TSCĐ, CCDC, lương và bảo hiểm, chiết khấu, hàng bán bị trả lại, tạm ứng, vay vốn).
 - Cần kiểm tra **hóa đơn điện tử (HĐĐT)** theo **Nghị định 123/2020/NĐ-CP** và **Thông tư 78/2021/TT-BTC** (ký hiệu mẫu số, ký hiệu hóa đơn, mã CQT, xử lý hóa đơn sai sót điều chỉnh/thay thế).
@@ -18,7 +18,7 @@ Trợ lý nghiệp vụ kế toán và thuế doanh nghiệp tại Việt Nam. H
 - Cần **đối chiếu bảng kê VAT đầu vào - đầu ra**, tính số thuế phải nộp hoặc còn được khấu trừ chuyển kỳ sau.
 - Cần tra cứu hoặc lập **lịch nhắc hạn nộp tờ khai thuế** (GTGT, TNCN, tạm tính TNDN, quyết toán năm).
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Khi người dùng chưa nêu rõ thông số, áp dụng mặc định sau và hỏi bổ sung ngắn gọn nếu cần phân biệt hạch toán:
 
@@ -40,7 +40,7 @@ Khi người dùng chưa nêu rõ thông số, áp dụng mặc định sau và 
   - *Thuế GTGT đầu vào không được khấu trừ*: Hóa đơn >= 20 triệu thanh toán tiền mặt, hóa đơn của doanh nghiệp bỏ trốn trước thời điểm xuất, hoặc chi phí không phục vụ SXKD.
   - *Chênh lệch sổ sách và tờ khai*: Luôn đối chiếu số dư cuối kỳ TK `133` với chỉ tiêu `[43]` và TK `33311` với chỉ tiêu `[40]` trên tờ khai `01/GTGT`.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 1. **Xác định chế độ kế toán & bản chất nghiệp vụ**:
    - Phân loại nghiệp vụ thuộc nhóm mua vào, bán ra, chi phí quản lý, tài sản, tiền lương hay điều chỉnh sai sót.
@@ -58,7 +58,7 @@ Khi người dùng chưa nêu rõ thông số, áp dụng mặc định sau và 
 5. **Nhắc hạn nộp tờ khai & nghĩa vụ thuế**:
    - Cung cấp mốc thời hạn nộp tờ khai theo Luật Quản lý thuế 38/2019/QH14 (ngày 20 tháng sau đối với kê khai tháng; ngày cuối cùng của tháng đầu quý sau đối với kê khai quý; ngày cuối cùng tháng thứ 3 sau năm dương lịch đối với quyết toán năm).
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 ```markdown
 ### 1. Tóm tắt nghiệp vụ & Chế độ áp dụng
@@ -79,7 +79,7 @@ Khi người dùng chưa nêu rõ thông số, áp dụng mặc định sau và 
 - **Lưu ý xử lý sai sót (nếu có):** [Lập 04/SS-HĐĐT / Hóa đơn điều chỉnh hoặc thay thế]
 ```
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 - [ ] Định khoản đúng số hiệu tài khoản theo **TT 200/2014/TT-BTC** hoặc **TT 133/2016/TT-BTC** (không trộn lẫn tài khoản giữa hai thông tư).
 - [ ] Tổng phát sinh Nợ bằng Tổng phát sinh Có trong mọi bút toán.

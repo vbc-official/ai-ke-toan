@@ -1,6 +1,6 @@
 {
   "name": "ai-ke-toan",
-  "displayName": "AI Kế Toán - Support Vietnamese accounting entries, e-invoices, and tax | Hỗ trợ xử lý hóa đơn và sổ sách",
+  "displayName": "AI Kế Toán - Hỗ trợ xử lý hóa đơn và sổ sách",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-ke-toan",
   "homepage": "https://github.com/vbc-official",
-  "description": "Support Vietnamese accounting entries, e-invoices, and tax. Hỗ trợ xử lý hóa đơn và sổ sách. Target: Accountants / Kế toán viên.",
+  "description": "Hỗ trợ xử lý hóa đơn và sổ sách. Đối tượng: Kế toán viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần hướng dẫn định khoản Nợ/Có cho các nghiệp vụ kinh tế phát sinh (mua bán hàng hóa, TSCĐ, CCDC, lương và bảo hiểm, chiết khấu, hàng bán bị trả lại, tạm ứng, vay vốn)",
